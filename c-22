@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int units;
+    char type;
+    float bill;
+
+    printf("Enter connection type (D for Domestic, C for Commercial): ");
+    scanf(" %c", &type);
+    printf("Enter units consumed: ");
+    scanf("%d", &units);
+
+    if (type == 'D' || type == 'd') {
+        if (units <= 100) {
+            bill = units * 2;
+        } else {
+            bill = units * 4;
+        }
+        printf("Domestic Bill = Rs %.2f\n", bill);
+    } else if (type == 'C' || type == 'c') {
+        if (units <= 100) {
+            bill = units * 5;
+        } else {
+            bill = units * 8;
+        }
+        printf("Commercial Bill = Rs %.2f\n", bill);
+    } else {
+        printf("Invalid Connection Type\n");
+    }
+    return 0;
+}
