@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main() {
+    int balance, amount;
+    printf("Enter account balance and withdrawal amount: ");
+    scanf("%d %d", &balance, &amount);
+
+    if (amount <= balance && amount % 100 == 0 && amount > 0) {
+        printf("Withdrawal Allowed\n");
+    } else {
+        printf("Invalid Withdrawal\n");
+    }
+    return 0;
+}
